@@ -6,6 +6,6 @@ A collection of combinational and sequential digital logic circuits implemented 
 
 ### Repository Contents
 * **VHDL:** 4-Bit Adder
-* **Verilog:** (Upcoming) Multiplexers, 4-Bit ALU, Finite State Machines
+            2-bit Comparator
 
 *Foundational exercises inspired by the University of Colorado Boulder FPGA Hardware Description Languages specialization, extended with custom testbenches and waveform verification.*
