@@ -6,6 +6,7 @@ A collection of combinational and sequential digital logic circuits implemented 
 
 ### Repository Contents
 **VHDL:** 
+* 1-bit Full Adder
 * 4-Bit Adder
 * 2-bit Comparator
 * Majority Vote Circuit
