@@ -8,5 +8,6 @@ A collection of combinational and sequential digital logic circuits implemented 
 **VHDL:** 
 * 4-Bit Adder
 * 2-bit Comparator
+* Majority Vote Circuit
 
 *Foundational exercises inspired by the University of Colorado Boulder FPGA Hardware Description Languages specialization, extended with custom testbenches and waveform verification.*
